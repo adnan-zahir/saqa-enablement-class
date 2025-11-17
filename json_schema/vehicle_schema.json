@@ -1,0 +1,27 @@
+{
+  "$id": "vehicle.schema.json",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "branch_id": { "type": "integer" },
+    "brand": { "type": "string" },
+    "model": { "type": "string" },
+    "plat_number": { "type": "string", "maxLength": 10 },
+    "type": { "type": "string", "maxLength": 50 },
+    "mileage": { "type": "number" },
+    "daily_price": { "type": "number" },
+    "availability_status": {
+      "type": "string",
+      "enum": ["AVAILABLE", "RENTED", "MAINTENANCE"]
+    }
+  },
+  "required": [
+    "id",
+    "branch_id",
+    "brand",
+    "model",
+    "plat_number",
+    "daily_price",
+    "availability_status"
+  ]
+}

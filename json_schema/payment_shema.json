@@ -1,0 +1,17 @@
+{
+  "$id": "payment.schema.json",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "reservation_id": { "type": "integer" },
+    "price": { "type": "number" },
+    "payment_method": { "type": "string" },
+    "payment_date": { "type": "string", "format": "date" },
+    "payment_status": {
+      "type": "string",
+      "enum": ["SUCCESS", "FAILED", "PENDING"]
+    },
+    "transaction_ref": { "type": "string" }
+  },
+  "required": ["id", "reservation_id", "price", "payment_status"]
+}

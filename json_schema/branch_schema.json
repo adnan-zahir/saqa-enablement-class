@@ -1,0 +1,11 @@
+{
+  "$id": "branch.schema.json",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "branch_name": { "type": "string", "maxLength": 50 },
+    "address": { "type": "string" },
+    "phone": { "type": "string", "maxLength": 15 }
+  },
+  "required": ["id", "branch_name"]
+}
