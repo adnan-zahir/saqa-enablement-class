@@ -1,15 +1,15 @@
 {
-  "$id": "reservation.schema.json",
+  "$id": "reservations_schema.json",
+  "title": "Reservations",
   "type": "object",
   "properties": {
     "id": { "type": "integer" },
     "customer_id": { "type": "integer" },
-    "vehicle_id": { "type": "integer" },
+    "vehicle_branch_id": { "type": "integer" },
     "pickup_branch_id": { "type": "integer" },
     "return_branch_id": { "type": "integer" },
     "start_date": { "type": "string", "format": "date-time" },
     "end_date": { "type": "string", "format": "date-time" },
-    "total_price": { "type": "number", "multipleOf": 0.001 },
     "payment_status": {
       "type": "string",
       "enum": ["UNPAID", "PAID", "PENDING"]
@@ -21,14 +21,11 @@
     "created_at": { "type": "string", "format": "date-time" }
   },
   "required": [
-    "id",
     "customer_id",
-    "vehicle_id",
+    "vehicle_branch_id",
     "pickup_branch_id",
     "return_branch_id",
     "start_date",
-    "end_date",
-    "reservation_status"
+    "end_date"
   ]
 }
-

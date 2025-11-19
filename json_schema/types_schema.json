@@ -1,0 +1,11 @@
+{
+  "$id": "types_schema.json",
+  "title": "Types",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "name": { "type": "string" },
+    "brand_id": { "type": "integer" }
+  },
+  "required": ["name", "brand_id"]
+}

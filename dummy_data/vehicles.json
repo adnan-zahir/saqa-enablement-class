@@ -1,0 +1,311 @@
+[
+  {
+    "id": 1,
+    "branch_id": 1,
+    "model_id": 1,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 2,
+    "branch_id": 1,
+    "model_id": 2,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 3,
+    "branch_id": 1,
+    "model_id": 3,
+    "availability_status": "RENTED"
+  },
+  {
+    "id": 4,
+    "branch_id": 1,
+    "model_id": 4,
+    "availability_status": "MAINTENANCE"
+  },
+  {
+    "id": 5,
+    "branch_id": 1,
+    "model_id": 5,
+    "availability_status": "AVAILABLE"
+  },
+
+  {
+    "id": 6,
+    "branch_id": 2,
+    "model_id": 6,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 7,
+    "branch_id": 2,
+    "model_id": 7,
+    "availability_status": "RENTED"
+  },
+  {
+    "id": 8,
+    "branch_id": 2,
+    "model_id": 8,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 9,
+    "branch_id": 2,
+    "model_id": 9,
+    "availability_status": "MAINTENANCE"
+  },
+  {
+    "id": 10,
+    "branch_id": 2,
+    "model_id": 10,
+    "availability_status": "AVAILABLE"
+  },
+
+  {
+    "id": 11,
+    "branch_id": 3,
+    "model_id": 11,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 12,
+    "branch_id": 3,
+    "model_id": 12,
+    "availability_status": "RENTED"
+  },
+  {
+    "id": 13,
+    "branch_id": 3,
+    "model_id": 13,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 14,
+    "branch_id": 3,
+    "model_id": 14,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 15,
+    "branch_id": 3,
+    "model_id": 15,
+    "availability_status": "MAINTENANCE"
+  },
+
+  {
+    "id": 16,
+    "branch_id": 4,
+    "model_id": 16,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 17,
+    "branch_id": 4,
+    "model_id": 17,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 18,
+    "branch_id": 4,
+    "model_id": 18,
+    "availability_status": "RENTED"
+  },
+  {
+    "id": 19,
+    "branch_id": 4,
+    "model_id": 19,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 20,
+    "branch_id": 4,
+    "model_id": 20,
+    "availability_status": "AVAILABLE"
+  },
+
+  {
+    "id": 21,
+    "branch_id": 5,
+    "model_id": 21,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 22,
+    "branch_id": 5,
+    "model_id": 22,
+    "availability_status": "MAINTENANCE"
+  },
+  {
+    "id": 23,
+    "branch_id": 5,
+    "model_id": 23,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 24,
+    "branch_id": 5,
+    "model_id": 24,
+    "availability_status": "RENTED"
+  },
+  {
+    "id": 25,
+    "branch_id": 5,
+    "model_id": 25,
+    "availability_status": "AVAILABLE"
+  },
+
+  {
+    "id": 26,
+    "branch_id": 1,
+    "model_id": 26,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 27,
+    "branch_id": 1,
+    "model_id": 27,
+    "availability_status": "RENTED"
+  },
+  {
+    "id": 28,
+    "branch_id": 1,
+    "model_id": 28,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 29,
+    "branch_id": 1,
+    "model_id": 29,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 30,
+    "branch_id": 1,
+    "model_id": 30,
+    "availability_status": "MAINTENANCE"
+  },
+
+  {
+    "id": 31,
+    "branch_id": 2,
+    "model_id": 31,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 32,
+    "branch_id": 2,
+    "model_id": 32,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 33,
+    "branch_id": 2,
+    "model_id": 33,
+    "availability_status": "RENTED"
+  },
+  {
+    "id": 34,
+    "branch_id": 2,
+    "model_id": 34,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 35,
+    "branch_id": 2,
+    "model_id": 35,
+    "availability_status": "AVAILABLE"
+  },
+
+  {
+    "id": 36,
+    "branch_id": 3,
+    "model_id": 36,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 37,
+    "branch_id": 3,
+    "model_id": 37,
+    "availability_status": "RENTED"
+  },
+  {
+    "id": 38,
+    "branch_id": 3,
+    "model_id": 38,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 39,
+    "branch_id": 3,
+    "model_id": 39,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 40,
+    "branch_id": 3,
+    "model_id": 40,
+    "availability_status": "MAINTENANCE"
+  },
+
+  {
+    "id": 41,
+    "branch_id": 4,
+    "model_id": 41,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 42,
+    "branch_id": 4,
+    "model_id": 42,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 43,
+    "branch_id": 4,
+    "model_id": 43,
+    "availability_status": "RENTED"
+  },
+  {
+    "id": 44,
+    "branch_id": 4,
+    "model_id": 44,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 45,
+    "branch_id": 4,
+    "model_id": 45,
+    "availability_status": "AVAILABLE"
+  },
+
+  {
+    "id": 46,
+    "branch_id": 5,
+    "model_id": 46,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 47,
+    "branch_id": 5,
+    "model_id": 47,
+    "availability_status": "RENTED"
+  },
+  {
+    "id": 48,
+    "branch_id": 5,
+    "model_id": 48,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 49,
+    "branch_id": 5,
+    "model_id": 49,
+    "availability_status": "AVAILABLE"
+  },
+  {
+    "id": 50,
+    "branch_id": 5,
+    "model_id": 50,
+    "availability_status": "MAINTENANCE"
+  }
+]

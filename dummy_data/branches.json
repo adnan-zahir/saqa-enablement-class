@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "branch_name": "Smart Rental Jakarta Pusat",
+    "address": "Jl. Merdeka No. 10, Jakarta Pusat, DKI Jakarta",
+    "phone": "0211110001"
+  },
+  {
+    "id": 2,
+    "branch_name": "Smart Rental Jakarta Selatan",
+    "address": "Jl. Gatot Subroto No. 22, Jakarta Selatan, DKI Jakarta",
+    "phone": "0211110002"
+  },
+  {
+    "id": 3,
+    "branch_name": "Smart Rental Bandung",
+    "address": "Jl. Asia Afrika No. 5, Kota Bandung, Jawa Barat",
+    "phone": "0221234501"
+  },
+  {
+    "id": 4,
+    "branch_name": "Smart Rental Surabaya",
+    "address": "Jl. Basuki Rahmat No. 88, Surabaya, Jawa Timur",
+    "phone": "0315557701"
+  },
+  {
+    "id": 5,
+    "branch_name": "Smart Rental Yogyakarta",
+    "address": "Jl. Malioboro No. 25, Yogyakarta, DI Yogyakarta",
+    "phone": "0274111101"
+  }
+]

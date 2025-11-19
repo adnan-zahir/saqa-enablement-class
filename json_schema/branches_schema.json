@@ -1,0 +1,11 @@
+{
+  "$id": "branches_schema.json",
+  "title": "Branches",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "branch_name": { "type": "string" },
+    "address": { "type": "string" },
+    "phone": { "type": "string" }
+  }
+}

@@ -1,10 +1,11 @@
 {
-  "$id": "payment.schema.json",
+  "$id": "payments_schema.json",
+  "title": "Payments",
   "type": "object",
   "properties": {
     "id": { "type": "integer" },
     "reservation_id": { "type": "integer" },
-    "price": { "type": "number" },
+    "total_price": { "type": "number" },
     "payment_method": { "type": "string" },
     "payment_date": { "type": "string", "format": "date" },
     "payment_status": {
@@ -13,5 +14,5 @@
     },
     "transaction_ref": { "type": "string" }
   },
-  "required": ["id", "reservation_id", "price", "payment_status"]
+  "required": ["reservation_id", "total_price", "payment_method"]
 }

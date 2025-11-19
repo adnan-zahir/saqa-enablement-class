@@ -1,0 +1,9 @@
+{
+  "$id": "brands_schema.json",
+  "title": "Brands",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "name": { "type": "string" }
+  }
+}

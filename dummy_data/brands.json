@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Toyota"
+  },
+  {
+    "id": 2,
+    "name": "Honda"
+  },
+  {
+    "id": 3,
+    "name": "Nissan"
+  },
+  {
+    "id": 4,
+    "name": "Mazda"
+  },
+  {
+    "id": 5,
+    "name": "Suzuki"
+  },
+  {
+    "id": 6,
+    "name": "Mitsubishi"
+  },
+  {
+    "id": 7,
+    "name": "Daihatsu"
+  },
+  {
+    "id": 8,
+    "name": "Hyundai"
+  },
+  {
+    "id": 9,
+    "name": "Kia"
+  },
+  {
+    "id": 10,
+    "name": "BMW"
+  }
+]

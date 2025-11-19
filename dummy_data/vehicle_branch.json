@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "vehicle_id": 1,
+    "branch_id": 1,
+    "plat_number": "B 1001 AA",
+    "mileage": 10500,
+    "daily_price": 305000
+  },
+  {
+    "id": 2,
+    "vehicle_id": 2,
+    "branch_id": 1,
+    "plat_number": "B 1002 AA",
+    "mileage": 11000,
+    "daily_price": 310000
+  },
+  {
+    "id": 3,
+    "vehicle_id": 3,
+    "branch_id": 1,
+    "plat_number": "B 1003 AA",
+    "mileage": 11500,
+    "daily_price": 315000
+  },
+  {
+    "id": 4,
+    "vehicle_id": 4,
+    "branch_id": 1,
+    "plat_number": "B 1004 AA",
+    "mileage": 12000,
+    "daily_price": 320000
+  },
+  {
+    "id": 5,
+    "vehicle_id": 5,
+    "branch_id": 1,
+    "plat_number": "B 1005 AA",
+    "mileage": 12500,
+    "daily_price": 325000
+  },
+  {
+    "id": 6,
+    "vehicle_id": 6,
+    "branch_id": 2,
+    "plat_number": "B 1006 AA",
+    "mileage": 13000,
+    "daily_price": 330000
+  },
+  {
+    "id": 7,
+    "vehicle_id": 7,
+    "branch_id": 2,
+    "plat_number": "B 1007 AA",
+    "mileage": 13500,
+    "daily_price": 335000
+  },
+  {
+    "id": 8,
+    "vehicle_id": 8,
+    "branch_id": 2,
+    "plat_number": "B 1008 AA",
+    "mileage": 14000,
+    "daily_price": 340000
+  },
+  {
+    "id": 9,
+    "vehicle_id": 9,
+    "branch_id": 2,
+    "plat_number": "B 1009 AA",
+    "mileage": 14500,
+    "daily_price": 345000
+  },
+  {
+    "id": 10,
+    "vehicle_id": 10,
+    "branch_id": 2,
+    "plat_number": "B 1010 AA",
+    "mileage": 15000,
+    "daily_price": 350000
+  },
+  {
+    "id": 11,
+    "vehicle_id": 11,
+    "branch_id": 3,
+    "plat_number": "B 1011 AA",
+    "mileage": 15500,
+    "daily_price": 355000
+  },
+  {
+    "id": 12,
+    "vehicle_id": 12,
+    "branch_id": 3,
+    "plat_number": "B 1012 AA",
+    "mileage": 16000,
+    "daily_price": 360000
+  },
+  {
+    "id": 13,
+    "vehicle_id": 13,
+    "branch_id": 3,
+    "plat_number": "B 1013 AA",
+    "mileage": 16500,
+    "daily_price": 365000
+  },
+  {
+    "id": 14,
+    "vehicle_id": 14,
+    "branch_id": 3,
+    "plat_number": "B 1014 AA",
+    "mileage": 17000,
+    "daily_price": 370000
+  },
+  {
+    "id": 15,
+    "vehicle_id": 15,
+    "branch_id": 3,
+    "plat_number": "B 1015 AA",
+    "mileage": 17500,
+    "daily_price": 375000
+  },
+  {
+    "id": 16,
+    "vehicle_id": 16,
+    "branch_id": 4,
+    "plat_number": "B 1016 AA",
+    "mileage": 18000,
+    "daily_price": 380000
+  },
+  {
+    "id": 17,
+    "vehicle_id": 17,
+    "branch_id": 4,
+    "plat_number": "B 1017 AA",
+    "mileage": 18500,
+    "daily_price": 385000
+  },
+  {
+    "id": 18,
+    "vehicle_id": 18,
+    "branch_id": 4,
+    "plat_number": "B 1018 AA",
+    "mileage": 19000,
+    "daily_price": 390000
+  },
+  {
+    "id": 19,
+    "vehicle_id": 19,
+    "branch_id": 4,
+    "plat_number": "B 1019 AA",
+    "mileage": 19500,
+    "daily_price": 395000
+  },
+  {
+    "id": 20,
+    "vehicle_id": 20,
+    "branch_id": 4,
+    "plat_number": "B 1020 AA",
+    "mileage": 20000,
+    "daily_price": 400000
+  },
+  {
+    "id": 21,
+    "vehicle_id": 21,
+    "branch_id": 5,
+    "plat_number": "B 1021 AA",
+    "mileage": 20500,
+    "daily_price": 405000
+  },
+  {
+    "id": 22,
+    "vehicle_id": 22,
+    "branch_id": 5,
+    "plat_number": "B 1022 AA",
+    "mileage": 21000,
+    "daily_price": 410000
+  },
+  {
+    "id": 23,
+    "vehicle_id": 23,
+    "branch_id": 5,
+    "plat_number": "B 1023 AA",
+    "mileage": 21500,
+    "daily_price": 415000
+  },
+  {
+    "id": 24,
+    "vehicle_id": 24,
+    "branch_id": 5,
+    "plat_number": "B 1024 AA",
+    "mileage": 22000,
+    "daily_price": 420000
+  },
+  {
+    "id": 25,
+    "vehicle_id": 25,
+    "branch_id": 5,
+    "plat_number": "B 1025 AA",
+    "mileage": 22500,
+    "daily_price": 425000
+  },
+  {
+    "id": 26,
+    "vehicle_id": 26,
+    "branch_id": 1,
+    "plat_number": "B 1026 AA",
+    "mileage": 23000,
+    "daily_price": 430000
+  },
+  {
+    "id": 27,
+    "vehicle_id": 27,
+    "branch_id": 1,
+    "plat_number": "B 1027 AA",
+    "mileage": 23500,
+    "daily_price": 435000
+  },
+  {
+    "id": 28,
+    "vehicle_id": 28,
+    "branch_id": 1,
+    "plat_number": "B 1028 AA",
+    "mileage": 24000,
+    "daily_price": 440000
+  },
+  {
+    "id": 29,
+    "vehicle_id": 29,
+    "branch_id": 1,
+    "plat_number": "B 1029 AA",
+    "mileage": 24500,
+    "daily_price": 445000
+  },
+  {
+    "id": 30,
+    "vehicle_id": 30,
+    "branch_id": 1,
+    "plat_number": "B 1030 AA",
+    "mileage": 25000,
+    "daily_price": 450000
+  },
+  {
+    "id": 31,
+    "vehicle_id": 31,
+    "branch_id": 2,
+    "plat_number": "B 1031 AA",
+    "mileage": 25500,
+    "daily_price": 455000
+  },
+  {
+    "id": 32,
+    "vehicle_id": 32,
+    "branch_id": 2,
+    "plat_number": "B 1032 AA",
+    "mileage": 26000,
+    "daily_price": 460000
+  },
+  {
+    "id": 33,
+    "vehicle_id": 33,
+    "branch_id": 2,
+    "plat_number": "B 1033 AA",
+    "mileage": 26500,
+    "daily_price": 465000
+  },
+  {
+    "id": 34,
+    "vehicle_id": 34,
+    "branch_id": 2,
+    "plat_number": "B 1034 AA",
+    "mileage": 27000,
+    "daily_price": 470000
+  },
+  {
+    "id": 35,
+    "vehicle_id": 35,
+    "branch_id": 2,
+    "plat_number": "B 1035 AA",
+    "mileage": 27500,
+    "daily_price": 475000
+  },
+  {
+    "id": 36,
+    "vehicle_id": 36,
+    "branch_id": 3,
+    "plat_number": "B 1036 AA",
+    "mileage": 28000,
+    "daily_price": 480000
+  },
+  {
+    "id": 37,
+    "vehicle_id": 37,
+    "branch_id": 3,
+    "plat_number": "B 1037 AA",
+    "mileage": 28500,
+    "daily_price": 485000
+  },
+  {
+    "id": 38,
+    "vehicle_id": 38,
+    "branch_id": 3,
+    "plat_number": "B 1038 AA",
+    "mileage": 29000,
+    "daily_price": 490000
+  },
+  {
+    "id": 39,
+    "vehicle_id": 39,
+    "branch_id": 3,
+    "plat_number": "B 1039 AA",
+    "mileage": 29500,
+    "daily_price": 495000
+  },
+  {
+    "id": 40,
+    "vehicle_id": 40,
+    "branch_id": 3,
+    "plat_number": "B 1040 AA",
+    "mileage": 30000,
+    "daily_price": 500000
+  },
+  {
+    "id": 41,
+    "vehicle_id": 41,
+    "branch_id": 4,
+    "plat_number": "B 1041 AA",
+    "mileage": 30500,
+    "daily_price": 505000
+  },
+  {
+    "id": 42,
+    "vehicle_id": 42,
+    "branch_id": 4,
+    "plat_number": "B 1042 AA",
+    "mileage": 31000,
+    "daily_price": 510000
+  },
+  {
+    "id": 43,
+    "vehicle_id": 43,
+    "branch_id": 4,
+    "plat_number": "B 1043 AA",
+    "mileage": 31500,
+    "daily_price": 515000
+  },
+  {
+    "id": 44,
+    "vehicle_id": 44,
+    "branch_id": 4,
+    "plat_number": "B 1044 AA",
+    "mileage": 32000,
+    "daily_price": 520000
+  },
+  {
+    "id": 45,
+    "vehicle_id": 45,
+    "branch_id": 4,
+    "plat_number": "B 1045 AA",
+    "mileage": 32500,
+    "daily_price": 525000
+  },
+  {
+    "id": 46,
+    "vehicle_id": 46,
+    "branch_id": 5,
+    "plat_number": "B 1046 AA",
+    "mileage": 33000,
+    "daily_price": 530000
+  },
+  {
+    "id": 47,
+    "vehicle_id": 47,
+    "branch_id": 5,
+    "plat_number": "B 1047 AA",
+    "mileage": 33500,
+    "daily_price": 535000
+  },
+  {
+    "id": 48,
+    "vehicle_id": 48,
+    "branch_id": 5,
+    "plat_number": "B 1048 AA",
+    "mileage": 34000,
+    "daily_price": 540000
+  },
+  {
+    "id": 49,
+    "vehicle_id": 49,
+    "branch_id": 5,
+    "plat_number": "B 1049 AA",
+    "mileage": 34500,
+    "daily_price": 545000
+  },
+  {
+    "id": 50,
+    "vehicle_id": 50,
+    "branch_id": 5,
+    "plat_number": "B 1050 AA",
+    "mileage": 35000,
+    "daily_price": 550000
+  }
+]

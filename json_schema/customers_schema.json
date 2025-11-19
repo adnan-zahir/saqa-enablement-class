@@ -1,0 +1,14 @@
+{
+  "$id": "customers_schema.json",
+  "title": "Customers",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "name": { "type": "string", "maxLength": 50 },
+    "email": { "type": "string", "format": "email" },
+    "phone": { "type": "string", "maxLength": 15 },
+    "driver_license_no": { "type": "string" },
+    "adress": { "type": "string" }
+  },
+  "required": ["name", "email", "phone", "driver_license_no"]
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Toyota SUV",
+    "brand_id": 1
+  },
+  {
+    "id": 2,
+    "name": "Toyota Sedan",
+    "brand_id": 1
+  },
+  {
+    "id": 3,
+    "name": "Honda SUV",
+    "brand_id": 2
+  },
+  {
+    "id": 4,
+    "name": "Honda Hatchback",
+    "brand_id": 2
+  },
+  {
+    "id": 5,
+    "name": "Nissan MPV",
+    "brand_id": 3
+  },
+  {
+    "id": 6,
+    "name": "Nissan Sedan",
+    "brand_id": 3
+  },
+  {
+    "id": 7,
+    "name": "Mazda SUV",
+    "brand_id": 4
+  },
+  {
+    "id": 8,
+    "name": "Mazda Wagon",
+    "brand_id": 4
+  },
+  {
+    "id": 9,
+    "name": "Suzuki Compact",
+    "brand_id": 5
+  },
+  {
+    "id": 10,
+    "name": "Suzuki MPV",
+    "brand_id": 5
+  },
+  {
+    "id": 11,
+    "name": "Mitsubishi SUV",
+    "brand_id": 6
+  },
+  {
+    "id": 12,
+    "name": "Mitsubishi Pickup",
+    "brand_id": 6
+  },
+  {
+    "id": 13,
+    "name": "Daihatsu Compact",
+    "brand_id": 7
+  },
+  {
+    "id": 14,
+    "name": "Daihatsu MPV",
+    "brand_id": 7
+  },
+  {
+    "id": 15,
+    "name": "Hyundai SUV",
+    "brand_id": 8
+  },
+  {
+    "id": 16,
+    "name": "Hyundai Electric",
+    "brand_id": 8
+  },
+  {
+    "id": 17,
+    "name": "Kia SUV",
+    "brand_id": 9
+  },
+  {
+    "id": 18,
+    "name": "Kia Sedan",
+    "brand_id": 9
+  },
+  {
+    "id": 19,
+    "name": "BMW SUV",
+    "brand_id": 10
+  },
+  {
+    "id": 20,
+    "name": "BMW Luxury Sedan",
+    "brand_id": 10
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "$id": "models_schema.json",
+  "title": "Models",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "name": { "type": "string" },
+    "type_id": { "type": "integer" }
+  },
+  "required": ["name", "type_id"]
+}

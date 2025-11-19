@@ -3,450 +3,404 @@
     "id": 1,
     "name": "Customer 1",
     "email": "customer1@example.com",
-    "phone": "08122867825",
+    "phone": "08120000001",
     "driver_license_no": "SIM20250001",
-    "adress": "Jl. Mawar No.1, Kota Jakarta",
-    "created_at": "2025-05-05T03:56:41Z"
+    "adress": "Jl. Melati No. 1, Jakarta"
   },
   {
     "id": 2,
     "name": "Customer 2",
     "email": "customer2@example.com",
-    "phone": "08125614226",
+    "phone": "08120000002",
     "driver_license_no": "SIM20250002",
-    "adress": "Jl. Mawar No.2, Kota Bandung",
-    "created_at": "2025-05-24T23:52:32Z"
+    "adress": "Jl. Cemara No. 2, Bandung"
   },
   {
     "id": 3,
     "name": "Customer 3",
     "email": "customer3@example.com",
-    "phone": "08123341057",
+    "phone": "08120000003",
     "driver_license_no": "SIM20250003",
-    "adress": "Jl. Mawar No.3, Kota Jakarta",
-    "created_at": "2025-02-13T08:14:14Z"
+    "adress": "Jl. Kenanga No. 3, Surabaya"
   },
   {
     "id": 4,
     "name": "Customer 4",
     "email": "customer4@example.com",
-    "phone": "08121768640",
+    "phone": "08120000004",
     "driver_license_no": "SIM20250004",
-    "adress": "Jl. Mawar No.4, Kota Jakarta",
-    "created_at": "2025-03-03T10:35:29Z"
+    "adress": "Jl. Mawar No. 4, Yogyakarta"
   },
   {
     "id": 5,
     "name": "Customer 5",
     "email": "customer5@example.com",
-    "phone": "08124860839",
+    "phone": "08120000005",
     "driver_license_no": "SIM20250005",
-    "adress": "Jl. Mawar No.5, Kota Medan",
-    "created_at": "2025-03-04T18:31:05Z"
+    "adress": "Jl. Anggrek No. 5, Jakarta"
   },
   {
     "id": 6,
     "name": "Customer 6",
     "email": "customer6@example.com",
-    "phone": "08129634737",
+    "phone": "08120000006",
     "driver_license_no": "SIM20250006",
-    "adress": "Jl. Mawar No.6, Kota Jakarta",
-    "created_at": "2025-02-07T05:34:24Z"
+    "adress": "Jl. Melati No. 6, Bandung"
   },
   {
     "id": 7,
     "name": "Customer 7",
     "email": "customer7@example.com",
-    "phone": "08124862743",
+    "phone": "08120000007",
     "driver_license_no": "SIM20250007",
-    "adress": "Jl. Mawar No.7, Kota Surabaya",
-    "created_at": "2025-06-30T01:24:19Z"
+    "adress": "Jl. Cemara No. 7, Surabaya"
   },
   {
     "id": 8,
     "name": "Customer 8",
     "email": "customer8@example.com",
-    "phone": "08129998393",
+    "phone": "08120000008",
     "driver_license_no": "SIM20250008",
-    "adress": "Jl. Mawar No.8, Kota Medan",
-    "created_at": "2025-04-09T01:01:50Z"
+    "adress": "Jl. Kenanga No. 8, Yogyakarta"
   },
   {
     "id": 9,
     "name": "Customer 9",
     "email": "customer9@example.com",
-    "phone": "08127076918",
+    "phone": "08120000009",
     "driver_license_no": "SIM20250009",
-    "adress": "Jl. Mawar No.9, Kota Bandung",
-    "created_at": "2025-05-10T12:11:58Z"
+    "adress": "Jl. Mawar No. 9, Jakarta"
   },
   {
     "id": 10,
     "name": "Customer 10",
     "email": "customer10@example.com",
-    "phone": "08127316644",
+    "phone": "08120000010",
     "driver_license_no": "SIM20250010",
-    "adress": "Jl. Mawar No.10, Kota Jakarta",
-    "created_at": "2025-02-01T02:03:51Z"
+    "adress": "Jl. Anggrek No. 10, Bandung"
   },
+
   {
     "id": 11,
     "name": "Customer 11",
     "email": "customer11@example.com",
-    "phone": "08121486965",
+    "phone": "08120000011",
     "driver_license_no": "SIM20250011",
-    "adress": "Jl. Mawar No.11, Kota Jakarta",
-    "created_at": "2025-06-21T14:20:23Z"
+    "adress": "Jl. Melati No. 11, Surabaya"
   },
   {
     "id": 12,
     "name": "Customer 12",
     "email": "customer12@example.com",
-    "phone": "08129137030",
+    "phone": "08120000012",
     "driver_license_no": "SIM20250012",
-    "adress": "Jl. Mawar No.12, Kota Jakarta",
-    "created_at": "2025-02-09T13:20:26Z"
+    "adress": "Jl. Cemara No. 12, Yogyakarta"
   },
   {
     "id": 13,
     "name": "Customer 13",
     "email": "customer13@example.com",
-    "phone": "08123681215",
+    "phone": "08120000013",
     "driver_license_no": "SIM20250013",
-    "adress": "Jl. Mawar No.13, Kota Surabaya",
-    "created_at": "2025-04-29T13:45:18Z"
+    "adress": "Jl. Kenanga No. 13, Jakarta"
   },
   {
     "id": 14,
     "name": "Customer 14",
     "email": "customer14@example.com",
-    "phone": "08122625932",
+    "phone": "08120000014",
     "driver_license_no": "SIM20250014",
-    "adress": "Jl. Mawar No.14, Kota Surabaya",
-    "created_at": "2025-03-29T19:49:02Z"
+    "adress": "Jl. Mawar No. 14, Bandung"
   },
   {
     "id": 15,
     "name": "Customer 15",
     "email": "customer15@example.com",
-    "phone": "08125379968",
+    "phone": "08120000015",
     "driver_license_no": "SIM20250015",
-    "adress": "Jl. Mawar No.15, Kota Yogyakarta",
-    "created_at": "2025-03-11T02:11:45Z"
+    "adress": "Jl. Anggrek No. 15, Surabaya"
   },
   {
     "id": 16,
     "name": "Customer 16",
     "email": "customer16@example.com",
-    "phone": "08122812193",
+    "phone": "08120000016",
     "driver_license_no": "SIM20250016",
-    "adress": "Jl. Mawar No.16, Kota Bandung",
-    "created_at": "2025-02-08T14:15:32Z"
+    "adress": "Jl. Melati No. 16, Yogyakarta"
   },
   {
     "id": 17,
     "name": "Customer 17",
     "email": "customer17@example.com",
-    "phone": "08127200426",
+    "phone": "08120000017",
     "driver_license_no": "SIM20250017",
-    "adress": "Jl. Mawar No.17, Kota Bandung",
-    "created_at": "2025-01-31T13:44:03Z"
+    "adress": "Jl. Cemara No. 17, Jakarta"
   },
   {
     "id": 18,
     "name": "Customer 18",
     "email": "customer18@example.com",
-    "phone": "08125751850",
+    "phone": "08120000018",
     "driver_license_no": "SIM20250018",
-    "adress": "Jl. Mawar No.18, Kota Bandung",
-    "created_at": "2025-02-19T00:57:18Z"
+    "adress": "Jl. Kenanga No. 18, Bandung"
   },
   {
     "id": 19,
     "name": "Customer 19",
     "email": "customer19@example.com",
-    "phone": "08128960022",
+    "phone": "08120000019",
     "driver_license_no": "SIM20250019",
-    "adress": "Jl. Mawar No.19, Kota Jakarta",
-    "created_at": "2025-05-13T02:43:01Z"
+    "adress": "Jl. Mawar No. 19, Surabaya"
   },
   {
     "id": 20,
     "name": "Customer 20",
     "email": "customer20@example.com",
-    "phone": "08124234034",
+    "phone": "08120000020",
     "driver_license_no": "SIM20250020",
-    "adress": "Jl. Mawar No.20, Kota Bandung",
-    "created_at": "2025-05-22T08:32:48Z"
+    "adress": "Jl. Anggrek No. 20, Yogyakarta"
   },
+
   {
     "id": 21,
     "name": "Customer 21",
     "email": "customer21@example.com",
-    "phone": "08121534376",
+    "phone": "08120000021",
     "driver_license_no": "SIM20250021",
-    "adress": "Jl. Mawar No.21, Kota Bandung",
-    "created_at": "2025-04-25T00:42:24Z"
+    "adress": "Jl. Melati No. 21, Jakarta"
   },
   {
     "id": 22,
     "name": "Customer 22",
     "email": "customer22@example.com",
-    "phone": "08122441989",
+    "phone": "08120000022",
     "driver_license_no": "SIM20250022",
-    "adress": "Jl. Mawar No.22, Kota Jakarta",
-    "created_at": "2025-06-13T18:35:41Z"
+    "adress": "Jl. Cemara No. 22, Bandung"
   },
   {
     "id": 23,
     "name": "Customer 23",
     "email": "customer23@example.com",
-    "phone": "08123359545",
+    "phone": "08120000023",
     "driver_license_no": "SIM20250023",
-    "adress": "Jl. Mawar No.23, Kota Jakarta",
-    "created_at": "2025-04-13T18:51:58Z"
+    "adress": "Jl. Kenanga No. 23, Surabaya"
   },
   {
     "id": 24,
     "name": "Customer 24",
     "email": "customer24@example.com",
-    "phone": "08123312922",
+    "phone": "08120000024",
     "driver_license_no": "SIM20250024",
-    "adress": "Jl. Mawar No.24, Kota Jakarta",
-    "created_at": "2025-04-18T08:48:03Z"
+    "adress": "Jl. Mawar No. 24, Yogyakarta"
   },
   {
     "id": 25,
     "name": "Customer 25",
     "email": "customer25@example.com",
-    "phone": "08126483309",
+    "phone": "08120000025",
     "driver_license_no": "SIM20250025",
-    "adress": "Jl. Mawar No.25, Kota Bandung",
-    "created_at": "2025-02-09T04:52:15Z"
+    "adress": "Jl. Anggrek No. 25, Jakarta"
   },
   {
     "id": 26,
     "name": "Customer 26",
     "email": "customer26@example.com",
-    "phone": "08121374221",
+    "phone": "08120000026",
     "driver_license_no": "SIM20250026",
-    "adress": "Jl. Mawar No.26, Kota Bandung",
-    "created_at": "2025-04-22T03:39:11Z"
+    "adress": "Jl. Melati No. 26, Bandung"
   },
   {
     "id": 27,
     "name": "Customer 27",
     "email": "customer27@example.com",
-    "phone": "08122093844",
+    "phone": "08120000027",
     "driver_license_no": "SIM20250027",
-    "adress": "Jl. Mawar No.27, Kota Medan",
-    "created_at": "2025-03-15T15:29:29Z"
+    "adress": "Jl. Cemara No. 27, Surabaya"
   },
   {
     "id": 28,
     "name": "Customer 28",
     "email": "customer28@example.com",
-    "phone": "08128482925",
+    "phone": "08120000028",
     "driver_license_no": "SIM20250028",
-    "adress": "Jl. Mawar No.28, Kota Jakarta",
-    "created_at": "2025-02-19T02:02:34Z"
+    "adress": "Jl. Kenanga No. 28, Yogyakarta"
   },
   {
     "id": 29,
     "name": "Customer 29",
     "email": "customer29@example.com",
-    "phone": "08125310696",
+    "phone": "08120000029",
     "driver_license_no": "SIM20250029",
-    "adress": "Jl. Mawar No.29, Kota Surabaya",
-    "created_at": "2025-05-20T05:58:39Z"
+    "adress": "Jl. Mawar No. 29, Jakarta"
   },
   {
     "id": 30,
     "name": "Customer 30",
     "email": "customer30@example.com",
-    "phone": "08127180478",
+    "phone": "08120000030",
     "driver_license_no": "SIM20250030",
-    "adress": "Jl. Mawar No.30, Kota Surabaya",
-    "created_at": "2025-04-19T18:57:40Z"
+    "adress": "Jl. Anggrek No. 30, Bandung"
   },
+
   {
     "id": 31,
     "name": "Customer 31",
     "email": "customer31@example.com",
-    "phone": "08129987227",
+    "phone": "08120000031",
     "driver_license_no": "SIM20250031",
-    "adress": "Jl. Mawar No.31, Kota Jakarta",
-    "created_at": "2025-06-09T21:21:04Z"
+    "adress": "Jl. Melati No. 31, Surabaya"
   },
   {
     "id": 32,
     "name": "Customer 32",
     "email": "customer32@example.com",
-    "phone": "08121652871",
+    "phone": "08120000032",
     "driver_license_no": "SIM20250032",
-    "adress": "Jl. Mawar No.32, Kota Jakarta",
-    "created_at": "2025-05-28T03:29:18Z"
+    "adress": "Jl. Cemara No. 32, Yogyakarta"
   },
   {
     "id": 33,
     "name": "Customer 33",
     "email": "customer33@example.com",
-    "phone": "08125954962",
+    "phone": "08120000033",
     "driver_license_no": "SIM20250033",
-    "adress": "Jl. Mawar No.33, Kota Yogyakarta",
-    "created_at": "2025-03-05T00:04:41Z"
+    "adress": "Jl. Kenanga No. 33, Jakarta"
   },
   {
     "id": 34,
     "name": "Customer 34",
     "email": "customer34@example.com",
-    "phone": "08128164639",
+    "phone": "08120000034",
     "driver_license_no": "SIM20250034",
-    "adress": "Jl. Mawar No.34, Kota Jakarta",
-    "created_at": "2025-01-23T15:34:34Z"
+    "adress": "Jl. Mawar No. 34, Bandung"
   },
   {
     "id": 35,
     "name": "Customer 35",
     "email": "customer35@example.com",
-    "phone": "08126703153",
+    "phone": "08120000035",
     "driver_license_no": "SIM20250035",
-    "adress": "Jl. Mawar No.35, Kota Jakarta",
-    "created_at": "2025-03-18T07:14:39Z"
+    "adress": "Jl. Anggrek No. 35, Surabaya"
   },
   {
     "id": 36,
     "name": "Customer 36",
     "email": "customer36@example.com",
-    "phone": "08128335183",
+    "phone": "08120000036",
     "driver_license_no": "SIM20250036",
-    "adress": "Jl. Mawar No.36, Kota Yogyakarta",
-    "created_at": "2025-02-22T19:02:37Z"
+    "adress": "Jl. Melati No. 36, Yogyakarta"
   },
   {
     "id": 37,
     "name": "Customer 37",
     "email": "customer37@example.com",
-    "phone": "08128684668",
+    "phone": "08120000037",
     "driver_license_no": "SIM20250037",
-    "adress": "Jl. Mawar No.37, Kota Bandung",
-    "created_at": "2025-04-25T13:19:12Z"
+    "adress": "Jl. Cemara No. 37, Jakarta"
   },
   {
     "id": 38,
     "name": "Customer 38",
     "email": "customer38@example.com",
-    "phone": "08122650549",
+    "phone": "08120000038",
     "driver_license_no": "SIM20250038",
-    "adress": "Jl. Mawar No.38, Kota Yogyakarta",
-    "created_at": "2025-01-24T04:52:23Z"
+    "adress": "Jl. Kenanga No. 38, Bandung"
   },
   {
     "id": 39,
     "name": "Customer 39",
     "email": "customer39@example.com",
-    "phone": "08128513517",
+    "phone": "08120000039",
     "driver_license_no": "SIM20250039",
-    "adress": "Jl. Mawar No.39, Kota Bandung",
-    "created_at": "2025-03-02T17:34:27Z"
+    "adress": "Jl. Mawar No. 39, Surabaya"
   },
   {
     "id": 40,
     "name": "Customer 40",
     "email": "customer40@example.com",
-    "phone": "08126427538",
+    "phone": "08120000040",
     "driver_license_no": "SIM20250040",
-    "adress": "Jl. Mawar No.40, Kota Medan",
-    "created_at": "2025-02-16T23:54:11Z"
+    "adress": "Jl. Anggrek No. 40, Yogyakarta"
   },
+
   {
     "id": 41,
     "name": "Customer 41",
     "email": "customer41@example.com",
-    "phone": "08126449363",
+    "phone": "08120000041",
     "driver_license_no": "SIM20250041",
-    "adress": "Jl. Mawar No.41, Kota Medan",
-    "created_at": "2025-02-21T06:48:06Z"
+    "adress": "Jl. Melati No. 41, Jakarta"
   },
   {
     "id": 42,
     "name": "Customer 42",
     "email": "customer42@example.com",
-    "phone": "08128180752",
+    "phone": "08120000042",
     "driver_license_no": "SIM20250042",
-    "adress": "Jl. Mawar No.42, Kota Bandung",
-    "created_at": "2025-03-19T18:24:51Z"
+    "adress": "Jl. Cemara No. 42, Bandung"
   },
   {
     "id": 43,
     "name": "Customer 43",
     "email": "customer43@example.com",
-    "phone": "08126018739",
+    "phone": "08120000043",
     "driver_license_no": "SIM20250043",
-    "adress": "Jl. Mawar No.43, Kota Surabaya",
-    "created_at": "2025-04-07T01:31:08Z"
+    "adress": "Jl. Kenanga No. 43, Surabaya"
   },
   {
     "id": 44,
     "name": "Customer 44",
     "email": "customer44@example.com",
-    "phone": "08127652468",
+    "phone": "08120000044",
     "driver_license_no": "SIM20250044",
-    "adress": "Jl. Mawar No.44, Kota Medan",
-    "created_at": "2025-06-10T19:44:03Z"
+    "adress": "Jl. Mawar No. 44, Yogyakarta"
   },
   {
     "id": 45,
     "name": "Customer 45",
     "email": "customer45@example.com",
-    "phone": "08121768185",
+    "phone": "08120000045",
     "driver_license_no": "SIM20250045",
-    "adress": "Jl. Mawar No.45, Kota Bandung",
-    "created_at": "2025-06-02T01:42:23Z"
+    "adress": "Jl. Anggrek No. 45, Jakarta"
   },
   {
     "id": 46,
     "name": "Customer 46",
     "email": "customer46@example.com",
-    "phone": "08126670470",
+    "phone": "08120000046",
     "driver_license_no": "SIM20250046",
-    "adress": "Jl. Mawar No.46, Kota Yogyakarta",
-    "created_at": "2025-04-02T04:10:11Z"
+    "adress": "Jl. Melati No. 46, Bandung"
   },
   {
     "id": 47,
     "name": "Customer 47",
     "email": "customer47@example.com",
-    "phone": "08121951824",
+    "phone": "08120000047",
     "driver_license_no": "SIM20250047",
-    "adress": "Jl. Mawar No.47, Kota Medan",
-    "created_at": "2025-06-04T02:29:21Z"
+    "adress": "Jl. Cemara No. 47, Surabaya"
   },
   {
     "id": 48,
     "name": "Customer 48",
     "email": "customer48@example.com",
-    "phone": "08126816163",
+    "phone": "08120000048",
     "driver_license_no": "SIM20250048",
-    "adress": "Jl. Mawar No.48, Kota Bandung",
-    "created_at": "2025-03-25T22:39:50Z"
+    "adress": "Jl. Kenanga No. 48, Yogyakarta"
   },
   {
     "id": 49,
     "name": "Customer 49",
     "email": "customer49@example.com",
-    "phone": "08128392912",
+    "phone": "08120000049",
     "driver_license_no": "SIM20250049",
-    "adress": "Jl. Mawar No.49, Kota Jakarta",
-    "created_at": "2025-04-13T04:29:28Z"
+    "adress": "Jl. Mawar No. 49, Jakarta"
   },
   {
     "id": 50,
     "name": "Customer 50",
     "email": "customer50@example.com",
-    "phone": "08121471899",
+    "phone": "08120000050",
     "driver_license_no": "SIM20250050",
-    "adress": "Jl. Mawar No.50, Kota Bandung",
-    "created_at": "2025-05-29T07:19:34Z"
+    "adress": "Jl. Anggrek No. 50, Bandung"
   }
 ]

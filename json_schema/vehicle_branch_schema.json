@@ -1,0 +1,14 @@
+{
+  "$id": "vehicle_branch_schema.json",
+  "title": "VehicleBranch",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "vehicle_id": { "type": "integer" },
+    "branch_id": { "type": "integer" },
+    "plat_number": { "type": "string" },
+    "mileage": { "type": "number" },
+    "daily_price": { "type": "number" }
+  },
+  "required": ["vehicle_id", "branch_id", "plat_number", "daily_price"]
+}

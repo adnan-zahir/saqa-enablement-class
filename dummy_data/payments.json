@@ -1,0 +1,461 @@
+[
+  {
+    "id": 1,
+    "reservation_id": 1,
+    "total_price": 915000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": "2025-01-02",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250102-0001"
+  },
+  {
+    "id": 2,
+    "reservation_id": 2,
+    "total_price": 1025000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-01-03",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250103-0002"
+  },
+  {
+    "id": 3,
+    "reservation_id": 3,
+    "total_price": 750000,
+    "payment_method": "EWALLET",
+    "payment_date": null,
+    "payment_status": "PENDING",
+    "transaction_ref": "TRX-20250103-0003"
+  },
+  {
+    "id": 4,
+    "reservation_id": 4,
+    "total_price": 880000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": "2025-01-06",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250106-0004"
+  },
+  {
+    "id": 5,
+    "reservation_id": 5,
+    "total_price": 990000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-01-07",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250107-0005"
+  },
+
+  {
+    "id": 6,
+    "reservation_id": 6,
+    "total_price": 1120000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-01-08",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250108-0006"
+  },
+  {
+    "id": 7,
+    "reservation_id": 7,
+    "total_price": 820000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": null,
+    "payment_status": "PENDING",
+    "transaction_ref": "TRX-20250109-0007"
+  },
+  {
+    "id": 8,
+    "reservation_id": 8,
+    "total_price": 1040000,
+    "payment_method": "EWALLET",
+    "payment_date": "2025-01-10",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250110-0008"
+  },
+  {
+    "id": 9,
+    "reservation_id": 9,
+    "total_price": 1300000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": null,
+    "payment_status": "FAILED",
+    "transaction_ref": "TRX-20250111-0009"
+  },
+  {
+    "id": 10,
+    "reservation_id": 10,
+    "total_price": 780000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": "2025-01-12",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250112-0010"
+  },
+
+  {
+    "id": 11,
+    "reservation_id": 11,
+    "total_price": 1140000,
+    "payment_method": "EWALLET",
+    "payment_date": "2025-01-13",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250113-0011"
+  },
+  {
+    "id": 12,
+    "reservation_id": 12,
+    "total_price": 950000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": null,
+    "payment_status": "PENDING",
+    "transaction_ref": "TRX-20250114-0012"
+  },
+  {
+    "id": 13,
+    "reservation_id": 13,
+    "total_price": 1230000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": "2025-01-15",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250115-0013"
+  },
+  {
+    "id": 14,
+    "reservation_id": 14,
+    "total_price": 860000,
+    "payment_method": "EWALLET",
+    "payment_date": null,
+    "payment_status": "FAILED",
+    "transaction_ref": "TRX-20250116-0014"
+  },
+  {
+    "id": 15,
+    "reservation_id": 15,
+    "total_price": 970000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-01-17",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250117-0015"
+  },
+
+  {
+    "id": 16,
+    "reservation_id": 16,
+    "total_price": 1210000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": "2025-01-18",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250118-0016"
+  },
+  {
+    "id": 17,
+    "reservation_id": 17,
+    "total_price": 880000,
+    "payment_method": "EWALLET",
+    "payment_date": null,
+    "payment_status": "PENDING",
+    "transaction_ref": "TRX-20250119-0017"
+  },
+  {
+    "id": 18,
+    "reservation_id": 18,
+    "total_price": 1100000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-01-20",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250120-0018"
+  },
+  {
+    "id": 19,
+    "reservation_id": 19,
+    "total_price": 760000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": null,
+    "payment_status": "FAILED",
+    "transaction_ref": "TRX-20250121-0019"
+  },
+  {
+    "id": 20,
+    "reservation_id": 20,
+    "total_price": 980000,
+    "payment_method": "EWALLET",
+    "payment_date": "2025-01-22",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250122-0020"
+  },
+
+  {
+    "id": 21,
+    "reservation_id": 21,
+    "total_price": 1020000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-01",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250201-0021"
+  },
+  {
+    "id": 22,
+    "reservation_id": 22,
+    "total_price": 840000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": null,
+    "payment_status": "PENDING",
+    "transaction_ref": "TRX-20250202-0022"
+  },
+  {
+    "id": 23,
+    "reservation_id": 23,
+    "total_price": 1200000,
+    "payment_method": "EWALLET",
+    "payment_date": null,
+    "payment_status": "FAILED",
+    "transaction_ref": "TRX-20250203-0023"
+  },
+  {
+    "id": 24,
+    "reservation_id": 24,
+    "total_price": 900000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-04",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250204-0024"
+  },
+  {
+    "id": 25,
+    "reservation_id": 25,
+    "total_price": 1130000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": "2025-02-05",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250205-0025"
+  },
+
+  {
+    "id": 26,
+    "reservation_id": 26,
+    "total_price": 980000,
+    "payment_method": "EWALLET",
+    "payment_date": null,
+    "payment_status": "PENDING",
+    "transaction_ref": "TRX-20250206-0026"
+  },
+  {
+    "id": 27,
+    "reservation_id": 27,
+    "total_price": 1040000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-07",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250207-0027"
+  },
+  {
+    "id": 28,
+    "reservation_id": 28,
+    "total_price": 1330000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": "2025-02-08",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250208-0028"
+  },
+  {
+    "id": 29,
+    "reservation_id": 29,
+    "total_price": 950000,
+    "payment_method": "EWALLET",
+    "payment_date": null,
+    "payment_status": "FAILED",
+    "transaction_ref": "TRX-20250209-0029"
+  },
+  {
+    "id": 30,
+    "reservation_id": 30,
+    "total_price": 1010000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-10",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250210-0030"
+  },
+
+  {
+    "id": 31,
+    "reservation_id": 31,
+    "total_price": 860000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": null,
+    "payment_status": "PENDING",
+    "transaction_ref": "TRX-20250211-0031"
+  },
+  {
+    "id": 32,
+    "reservation_id": 32,
+    "total_price": 1150000,
+    "payment_method": "EWALLET",
+    "payment_date": "2025-02-12",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250212-0032"
+  },
+  {
+    "id": 33,
+    "reservation_id": 33,
+    "total_price": 1280000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-13",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250213-0033"
+  },
+  {
+    "id": 34,
+    "reservation_id": 34,
+    "total_price": 920000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": null,
+    "payment_status": "FAILED",
+    "transaction_ref": "TRX-20250214-0034"
+  },
+  {
+    "id": 35,
+    "reservation_id": 35,
+    "total_price": 1170000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-15",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250215-0035"
+  },
+
+  {
+    "id": 36,
+    "reservation_id": 36,
+    "total_price": 780000,
+    "payment_method": "EWALLET",
+    "payment_date": null,
+    "payment_status": "PENDING",
+    "transaction_ref": "TRX-20250216-0036"
+  },
+  {
+    "id": 37,
+    "reservation_id": 37,
+    "total_price": 1050000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": "2025-02-17",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250217-0037"
+  },
+  {
+    "id": 38,
+    "reservation_id": 38,
+    "total_price": 1340000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-18",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250218-0038"
+  },
+  {
+    "id": 39,
+    "reservation_id": 39,
+    "total_price": 890000,
+    "payment_method": "EWALLET",
+    "payment_date": null,
+    "payment_status": "FAILED",
+    "transaction_ref": "TRX-20250219-0039"
+  },
+  {
+    "id": 40,
+    "reservation_id": 40,
+    "total_price": 1080000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-20",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250220-0040"
+  },
+
+  {
+    "id": 41,
+    "reservation_id": 41,
+    "total_price": 920000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": null,
+    "payment_status": "PENDING",
+    "transaction_ref": "TRX-20250221-0041"
+  },
+  {
+    "id": 42,
+    "reservation_id": 42,
+    "total_price": 1190000,
+    "payment_method": "EWALLET",
+    "payment_date": "2025-02-22",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250222-0042"
+  },
+  {
+    "id": 43,
+    "reservation_id": 43,
+    "total_price": 1300000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-23",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250223-0043"
+  },
+  {
+    "id": 44,
+    "reservation_id": 44,
+    "total_price": 850000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": null,
+    "payment_status": "FAILED",
+    "transaction_ref": "TRX-20250224-0044"
+  },
+  {
+    "id": 45,
+    "reservation_id": 45,
+    "total_price": 1120000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-25",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250225-0045"
+  },
+
+  {
+    "id": 46,
+    "reservation_id": 46,
+    "total_price": 1040000,
+    "payment_method": "EWALLET",
+    "payment_date": null,
+    "payment_status": "PENDING",
+    "transaction_ref": "TRX-20250226-0046"
+  },
+  {
+    "id": 47,
+    "reservation_id": 47,
+    "total_price": 1250000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": "2025-02-27",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250227-0047"
+  },
+  {
+    "id": 48,
+    "reservation_id": 48,
+    "total_price": 1360000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-02-28",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250228-0048"
+  },
+  {
+    "id": 49,
+    "reservation_id": 49,
+    "total_price": 870000,
+    "payment_method": "CREDIT_CARD",
+    "payment_date": null,
+    "payment_status": "FAILED",
+    "transaction_ref": "TRX-20250301-0049"
+  },
+  {
+    "id": 50,
+    "reservation_id": 50,
+    "total_price": 1150000,
+    "payment_method": "BANK_TRANSFER",
+    "payment_date": "2025-03-02",
+    "payment_status": "SUCCESS",
+    "transaction_ref": "TRX-20250302-0050"
+  }
+]
